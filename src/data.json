@@ -1,0 +1,98 @@
+[
+    {
+      "id": 1,
+      "name": "Pan artesanal",
+      "category": "Panadería",
+      "price": 2.50,
+      "image": "/images/Panartesanala.png",
+      "quantity": 0
+    },
+    {
+      "id": 2,
+      "name": "Croissant",
+      "category": "Panadería",
+      "price": 1.80,
+      "image": "/images/Croissant.png",
+      "quantity": 0
+    },
+    {
+      "id": 3,
+      "name": "Zumo de Naranja",
+      "category": "Bebidas",
+      "price": 3.00,
+      "image": "/images/Jugodenaranja.png",
+      "quantity": 0
+    },
+    {
+      "id": 4,
+      "name": "Café Americano",
+      "category": "Bebidas",
+      "price": 2.20,
+      "image": "/images/Cafeamericano.png",
+      "quantity": 0
+    },
+    {
+      "id": 5,
+      "name": "Tarta de Manzana",
+      "category": "Postres",
+      "price": 4.50,
+      "image": "/images/TartaDeManzana.png",
+      "quantity": 0
+    },
+    {
+      "id": 6,
+      "name": "Baguette",
+      "category": "Panadería",
+      "price": 1.20,
+      "image": "/images/Baguette.png",
+      "quantity": 0
+    },
+    {
+      "id": 7,
+      "name": "Batido de Frutas",
+      "category": "Bebidas",
+      "price": 3.80,
+      "image": "/images/BatidoDeFrutas.png",
+      "quantity": 0
+    },
+    {
+      "id": 8,
+      "name": "Galletas de Avena",
+      "category": "Panadería",
+      "price": 2.00,
+      "image": "/images/GalletaDeAvena.png",
+      "quantity": 0
+    },
+    {
+      "id": 9,
+      "name": "Sándwich de Jamón y Queso",
+      "category": "Comida",
+      "price": 5.50,
+      "image": "/images/SandwichJamonQueso.png",
+      "quantity": 0
+    },
+    {
+      "id": 10,
+      "name": "Ensalada César",
+      "category": "Comida",
+      "price": 6.75,
+      "image": "/images/EnsaladaCesar.png",
+      "quantity": 0
+    },
+    {
+        "id": 11,
+        "name": "Muffin de Arándanos",
+        "category": "Panadería",
+        "price": 2.70,
+        "image": "/images/MuffinArandanos.png",
+        "quantity": 0
+      },
+      {
+        "id": 12,
+        "name": "Té Verde",
+        "category": "Bebidas",
+        "price": 2.10,
+        "image": "/images/TeVerde.png",
+        "quantity": 0
+      }
+  ]
